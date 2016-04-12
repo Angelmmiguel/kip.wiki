@@ -1,6 +1,6 @@
 # Installation
 
-You can install Kip using `docker-compose` or installing all components in a custom server.
+You can install Kip in different ways. The easiest way is with `docker-compose`, but you can install it in a custom server
 
 ## Docker compose
 
