@@ -34,6 +34,8 @@ To update the web go to the `kip` folder and run the following command:
 ./scripts/docker_update.sh
 ```
 
-## Manual
+## Linux
+
+### NGINX + Ubuntu server
 
 TODO: Write this guide...
