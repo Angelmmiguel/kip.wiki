@@ -4,6 +4,9 @@
 
 You can install Kip in different ways. The easiest way is with `docker-compose`, but you can install it in a custom server.
 
+* [Docker Compose](https://github.com/Angelmmiguel/kip/wiki/Installation#docker-compose)
+* [Ubuntu + NGINX](https://github.com/Angelmmiguel/kip/wiki/Installation#nginx--ubuntu-server)
+
 # Docker compose
 
 To run Kip with [docker](https://docker.com/) follow it's [installation guide](https://docs.docker.com/engine/installation/) to get `docker-engine` and `docker-compose`. After install docker tools, run next commands in a terminal:
