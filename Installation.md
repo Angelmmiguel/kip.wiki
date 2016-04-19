@@ -121,8 +121,8 @@ production:
 Now, create MongoDB indexes and launch the application:
 
 ```bash
-bundle exec rake db:setup
-bundle exec puma -C config/puma.rb
+RAILS_ENV=production bundle exec rake db:setup
+RAILS_ENV=production bundle exec puma -C config/puma.rb
 ```
 
 The last step is configuring NGINX to redirect HTTP request to `Kip`. Create the NGINX configuration file:
